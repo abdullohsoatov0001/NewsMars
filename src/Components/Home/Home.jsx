@@ -1,7 +1,7 @@
 import React from 'react'
 import Header from '../Header/Header'
 import Section from '../Section/Section1/Section'
-import AboutMarsNews from '../Section/Teachers/AboutUs'
+import AboutMarsNews from '../Section/About/AboutUs'
 import Contacts from '../Section/Contacts/Contacts'
 import Footer from '../Footer/Footer'
 

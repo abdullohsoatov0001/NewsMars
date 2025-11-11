@@ -2,11 +2,11 @@ import React from 'react'
 import { Routes, Route } from "react-router-dom"
 import Header from './Components/Header/Header'
 import Section from './Components/Section/Section1/Section'
-import AboutUs from './Components/Section/Teachers/AboutUs'
+import AboutUs from './Components/Section/About/AboutUs.jsx'
 import Contacts from './Components/Section/Contacts/Contacts'
 import Footer from './Components/Footer/Footer'
 import Home from './Components/Home/Home.jsx'
-import News from './Components Admin/News/News.jsx';
+import News from './Components News/News/News/News.js';
 const App = () => {
   return (
     <div>

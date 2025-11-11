@@ -3,9 +3,7 @@ import React from "react";
 export default function AboutMarsNews() {
   return (
     <section id="about" className="py-16 bg-gradient-to-b from-black/0 to-black/30 text-white">
-      <div className='h-[1px] bg-white w-full mt-[80px] '></div>
-
-      <div className="max-w-[1150px] mx-auto px-6 mt-[30px]">
+      <div className="max-w-[1150px] mx-auto px-6">
         <h2 className="text-3xl md:text-4xl font-bold mb-6">О нас</h2>
 
         <p className="text-gray-300 mb-8">
