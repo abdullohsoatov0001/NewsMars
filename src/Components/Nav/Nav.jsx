@@ -1,0 +1,28 @@
+import React from 'react'
+
+const Nav = () => {
+    return (
+        <nav className="bg-[#0B0E16] py-5 ">
+            <div className='max-w-[1150px] flex justify-between  items-center mx-auto'>
+                <p className="text-[32px] font-bold text-white tracking-wide hover:text-[#FF2E63] transition duration-300 cursor-pointer">
+                    MarsNews
+                </p>
+
+                <ul className="text-white text-[18px] flex gap-10">
+                    {["Главная", "Новости", "О нас", "Контакты"].map((item) => (
+                        <li key={item}>
+                            <a href="#" className="relative py-2 transition duration-300 hover:text-[#FF2E63] 
+              after:content-[''] after:absolute after:left-0 after:-bottom-1 
+              after:w-0 after:h-[2px] after:bg-[#ff2e2e] hover:after:w-full after:transition-all after:duration-300"
+                            >
+                                {item}
+                            </a>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </nav>
+    )
+}
+
+export default Nav
