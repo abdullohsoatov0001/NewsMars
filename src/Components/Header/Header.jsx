@@ -6,7 +6,6 @@ import imgHeader from './../../assets/png.png';
 const Header = () => {
     return (
         <header className="">
-            <Nav />
             <div className="max-w-[1150px] mx-auto mt-[100px]">
                 <div className="max-w-[1150px] mx-auto flex items-center justify-between gap-10">
 

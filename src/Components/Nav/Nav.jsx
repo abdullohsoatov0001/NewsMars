@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom'
 
 const Nav = () => {
     return (
+        <div>
         <nav className="bg-[#0B0E16] py-5 ">
-            <div className='max-w-[1150px] flex justify-between  items-center mx-auto'>
+            <div className='max-w-[1150px] flex justify-between  items-center mx-auto bg-inherit'>
                 <p className="text-[32px] font-bold text-white tracking-wide hover:text-[#FF2E63] transition duration-300 cursor-pointer">
                     MarsNews
                 </p>
@@ -23,6 +24,8 @@ const Nav = () => {
                 </ul>
             </div>
         </nav >
+        <div className='h-0.5 bg-[#FF2E63]'></div>
+        </div>
     )
 }
 

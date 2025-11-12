@@ -12,7 +12,7 @@ const Home = () => {
         <Section/>
         <AboutMarsNews/>
         <Contacts/>
-        <Footer/>
+        
     </>
   )
 }

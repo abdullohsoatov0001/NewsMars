@@ -6,11 +6,12 @@ import AboutUs from './Components/Section/About/AboutUs.jsx'
 import Contacts from './Components/Section/Contacts/Contacts'
 import Footer from './Components/Footer/Footer'
 import Home from './Components/Home/Home.jsx'
-import News from './Components News/News/News/News.js';
+import News from './Components/For Links/News/News.jsx'
+import Nav from './Components/Nav/Nav.jsx'
 const App = () => {
   return (
     <div>
-
+       <Nav/>
       <Routes>
         <Route path='/' element={<Home />} />
         <Route path='/news' element={<News />} />
